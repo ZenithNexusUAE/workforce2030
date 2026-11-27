@@ -66,8 +66,21 @@
                   >Speakers</a
                 >
               </li>
-              <li class="nav-item">
-                <a class="nav-link" href="./about-us.html">About Us</a>
+              <li class="nav-item dropdown nav-about-dropdown">
+                <a
+                  class="nav-link"
+                  href="./about-us.html"
+                  aria-haspopup="true"
+                >
+                  About Us <span class="nav-dropdown-caret" aria-hidden="true"></span>
+                </a>
+                <ul class="dropdown-menu">
+                  <li>
+                    <a class="dropdown-item" href="./privacy-policy.html"
+                      >Privacy Policy</a
+                    >
+                  </li>
+                </ul>
               </li>
             </ul>
             <nav class="hero-social-links" aria-label="Social media">
@@ -631,6 +644,13 @@
         </div>
       </section>
     </main>
+
+    <footer class="site-legal-footer">
+      <div class="privacy-policy-container">
+        <span>WORKFORCE 2030 | DUBAI, UAE</span>
+        <a href="./privacy-policy.html">Privacy Policy</a>
+      </div>
+    </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="./script.js?v=20270414"></script>
